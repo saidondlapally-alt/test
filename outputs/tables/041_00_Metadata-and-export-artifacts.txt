@@ -1,0 +1,37 @@
+field            type   source  \
+0              ROUTE_KEY  tuple[str,str]  Derived   
+1            ROUTE_LABEL             str  Derived   
+2        FARE_RT_PER_PAX           float  Tickets   
+3    AVG_FARE_OW_PER_PAX           float  Derived   
+4                PAX_EST           float  Derived   
+5         LEG_TICKET_REV           float  Derived   
+6            LEG_BAG_REV           float  Derived   
+7      LEG_VAR_MILE_COST           float  Derived   
+8         LEG_DELAY_COST           float  Derived   
+9       LEG_AIRPORT_COST           float  Derived   
+10           LEG_REVENUE           float  Derived   
+11              LEG_COST           float  Derived   
+12            LEG_PROFIT           float  Derived   
+13        roundtrips_est             int  Derived   
+14     avg_profit_per_rt           float  Derived   
+15                 score           float  Derived   
+16  breakeven_roundtrips             int  Derived   
+
+                                           definition  
+0    Unordered (min,max) IATA pair for route grouping  
+1                   Human label 'AAA↔BBB' for visuals  
+2   Roundtrip fare per passenger (ITIN_FARE/PASSEN...  
+3   Mean directional one-way fare/pax from Tickets...  
+4        Estimated pax per leg (200 * OCCUPANCY_RATE)  
+5   Ticket revenue per leg (AVG_FARE_OW_PER_PAX * ...  
+6           Bag revenue per leg ($35 * 50% * PAX_EST)  
+7             Per-mile cost per leg (9.18 * DISTANCE)  
+8          Op delay cost beyond 15m dep+arr ($75/min)  
+9        Landing fee at DEST ($5k medium, $10k large)  
+10                       Ticket + bag revenue per leg  
+11           Variable miles + landing + delay per leg  
+12                             Revenue - Cost per leg  
+13                Estimated roundtrips: floor(legs/2)  
+14                      profit_total / roundtrips_est  
+15  0.7*profit_norm + 0.3*(1 - normalized p95 ARR_...  
+16               ceil(90,000,000 / avg_profit_per_rt)

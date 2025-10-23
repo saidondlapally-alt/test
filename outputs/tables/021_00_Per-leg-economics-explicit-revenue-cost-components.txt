@@ -1,0 +1,4 @@
+LEG_REVENUE  LEG_COST  LEG_PROFIT
+legs     1.54e+06  1.54e+06    1.54e+06
+sum      2.94e+10  2.76e+10    1.76e+09
+mean     1.91e+04  1.79e+04    1.15e+03

@@ -1,0 +1,13 @@
+ROUTE_LABEL  score  profit_total  roundtrips_est  avg_profit_per_rt  \
+812     CLT↔GSP   0.95      6.04e+07             773           78181.97   
+811     CLT↔GSO   0.91      5.25e+07             743           70600.42   
+806     CLT↔FLO   0.88      4.97e+07             252          197390.71   
+847     CLT↔MYR   0.88      4.62e+07             677           68253.02   
+821     CLT↔ILM   0.87      4.52e+07             732           61798.63   
+
+     arr_delay_p95  dep_delay_p95  avg_occ  breakeven_roundtrips  
+812          44.00          55.70     0.65                  1152  
+811          46.40          48.70     0.65                  1275  
+806          55.85          58.85     0.65                   456  
+847          34.00          37.35     0.65                  1319  
+821          39.80          45.00     0.66                  1457

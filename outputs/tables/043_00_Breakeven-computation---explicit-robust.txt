@@ -1,0 +1,13 @@
+ROUTE_LABEL  roundtrips_est  avg_profit_per_rt  arr_delay_p95  \
+812     CLT↔GSP             773           78181.97          44.00   
+811     CLT↔GSO             743           70600.42          46.40   
+806     CLT↔FLO             252          197390.71          55.85   
+847     CLT↔MYR             677           68253.02          34.00   
+821     CLT↔ILM             732           61798.63          39.80   
+
+     dep_delay_p95  avg_occ  breakeven_roundtrips  
+812          55.70     0.65                1152.0  
+811          48.70     0.65                1275.0  
+806          58.85     0.65                 456.0  
+847          37.35     0.65                1319.0  
+821          45.00     0.66                1457.0

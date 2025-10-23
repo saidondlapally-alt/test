@@ -1,0 +1,17 @@
+KPI  \
+0          Profit per roundtrip   
+1   On-time arrival rate (≤15m)   
+2      Delay cost per roundtrip   
+3       Load factor (occupancy)   
+4  Revenue per seat-mile (RASM)   
+5     Cost per seat-mile (CASM)   
+6           Bag revenue per pax   
+
+                                              Reason  
+0  Directly ties to breakeven speed and capital e...  
+1  Protects 'On time, for you' brand; leading ind...  
+2  Quantifies operational slippage that erodes ma...  
+3  Capacity utilization; informs pricing & schedu...  
+4        Topline efficiency, normalized for distance  
+5  Cost discipline, normalized for distance/capacity  
+6  Ancillary revenue lever; complements ticket pr...

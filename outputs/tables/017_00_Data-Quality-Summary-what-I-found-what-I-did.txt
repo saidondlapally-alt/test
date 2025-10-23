@@ -1,0 +1,11 @@
+issue  count  \
+0                       OCCUPANCY_RATE missing (raw)    310   
+1                 OCCUPANCY_RATE outside [0,1] (raw)      0   
+2                       DISTANCE ≤ 0 after Q1 filter      0   
+3  Airports without medium/large class (non-US or...   8241   
+
+                                              action  
+0  I clip to [0,1]; rows that remain NaN are excl...  
+1  Clipped to [0,1] to avoid overstated/negative pax  
+2  Excluded — per-mile economics need positive miles  
+3                Excluded — scope is US medium/large

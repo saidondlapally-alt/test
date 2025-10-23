@@ -1,0 +1,4 @@
+frame     rows
+0     flights(Q1, ex-cancel)  1861372
+1        fares_dir(Q1 RT→OW)    40280
+2  airports(US medium/large)      821
